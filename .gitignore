@@ -2,4 +2,5 @@
 /runs/
 /results/
 .env
+github_update.sh
 *.foam
