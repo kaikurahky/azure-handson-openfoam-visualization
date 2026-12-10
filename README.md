@@ -1030,7 +1030,6 @@ Windows クライアントに ParaView をインストールします。 Windows
 - OpenFOAM v2312 ソース配布：https://dl.openfoam.com/source/v2312/
 - OpenFOAM v2312 ビルドガイド：https://gitlab.com/openfoam/core/openfoam/-/blob/OpenFOAM-v2312/doc/Build.md
 - MPI選択の実装：https://gitlab.com/openfoam/core/openfoam/-/blob/OpenFOAM-v2312/etc/config.sh/mpi
-- ThirdPartyの`makeOPENMPI`：上記v2312配布の`ThirdParty-v2312.tgz`に同梱。追加configureオプションは`--`の後に指定
 - OpenMPI 4.1.2のSlurm検出：https://github.com/open-mpi/ompi/blob/v4.1.2/config/orte_check_slurm.m4
 - CycleCloudとSlurmの連携：https://learn.microsoft.com/azure/cyclecloud/slurm
 - https://gitlab.com/openfoam/core/openfoam/-/tree/OpenFOAM-v2312/tutorials/incompressible/simpleFoam/motorBike
