@@ -3,7 +3,7 @@ title: "Azure HPC で OpenFOAM を実行、解析結果を可視化する"
 emoji: "🌊"
 type: "tech"
 topics: ["azure", "openfoam", "cyclecloud", "hpc", "paraview"]
-published: false
+published: true
 ---
 
 # Azure HPC で OpenFOAM / MotorBike の解析/可視化を実施
