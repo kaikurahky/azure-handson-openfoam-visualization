@@ -140,11 +140,11 @@ motorBike/
     └── controlDict         solver、終了反復、出力設定
 ```
 
-## 3. ANF の共有領域を準備する
+## 3. 外部共有ファイルサーバを ANF で構築する
 
-### 3-1. ANF を使う理由と前提
+### 3-1. ANF について
 
-ANF は Azure のマネージドファイルサービスです。NFS ボリュームを Linux マスターノード、計算ノードからマウントし、同じソース、実行ファイル、結果を複数 VM からアクセスできるようになります。
+Azure NetApp Files（ANF）は Azure のマネージドファイルサービスです。NFS ボリュームを Linux マスターノード、計算ノードからマウントし、同じソース、実行ファイル、結果を複数 VM からアクセスできるようになります。
 
 - Azure Portal の ANF アカウント → capacity pool → NFS ボリュームを用意。既存ボリュームがあれば再利用。
 - ANF の委任サブネット、VM からの接続性、NFS 用の通信、export policy を管理者に確認。
@@ -729,7 +729,7 @@ sinfo -o "%P %a %D %c %m"
 |---|---|---|---:|---:|---|
 | ① InfiniBand | HBv3×2 | `hpc` | 64プロセス | 128プロセス | [run_motorbike_ib.sh](./run_motorbike_ib.sh) |
 | ② Ethernet | F8asv7×2 | `htc` | 8プロセス | 16プロセス | [run_motorbike_ether.sh](./run_motorbike_ether.sh) |
-| ② 上記共に必要なスクリプト | - | - | - | - | [motorbike-common.sh](./motorbike-common.sh) |
+| ② 上記両方で必要な共通スクリプト | - | - | - | - | [motorbike-common.sh](./motorbike-common.sh) |
 
 「プロセス」は仕事を分担する計算プログラムの数です。①は64個ずつ2台で動かします。HBv3の全コアを使う指定ではありません。どちらも1プロセスに1 CPUを割り当て、ノードを専有します。
 
