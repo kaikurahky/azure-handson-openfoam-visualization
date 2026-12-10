@@ -3,4 +3,6 @@
 /results/
 .env
 github_update.sh
+package-lock.json
+package.json
 *.foam
