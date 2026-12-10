@@ -731,9 +731,9 @@ sinfo -o "%P %a %D %c %m"
 
 | 方法 | VMと台数 | partition | 1台あたり | 合計 | ジョブスクリプト |
 |---|---|---|---:|---:|---|
-| ① InfiniBand | HBv3×2 | `hpc` | 64プロセス | 128プロセス | [run_motorbike_ib.sh](https://github.com/kaikurahky/azure-handson-openfoam-visualization/blob/main/run_motorbike_ib.sh) |
-| ② Ethernet | F8asv7×2 | `htc` | 8プロセス | 16プロセス | [run_motorbike_ether.sh](https://github.com/kaikurahky/azure-handson-openfoam-visualization/blob/main/run_motorbike_ether.sh) |
-| ② 上記両方で必要な共通スクリプト | - | - | - | - | [motorbike-common.sh](https://github.com/kaikurahky/azure-handson-openfoam-visualization/blob/main/motorbike-common.sh) |
+| ① InfiniBand | HBv3×2 | `hpc` | 64プロセス | 128プロセス | [run_motorbike_ib.sh](https://github.com/kaikurahky/shared_scripts/blob/main/cyclecloud_openfoam_motorbike/run_motorbike_ib.sh) |
+| ② Ethernet | F8asv7×2 | `htc` | 8プロセス | 16プロセス | [run_motorbike_ether.sh](https://github.com/kaikurahky/shared_scripts/blob/main/cyclecloud_openfoam_motorbike/run_motorbike_ether.sh) |
+| ② 上記両方で必要な共通スクリプト | - | - | - | - | [motorbike-common.sh](https://github.com/kaikurahky/shared_scripts/blob/main/cyclecloud_openfoam_motorbike/motorbike-common.sh) |
 
 「プロセス」は仕事を分担する計算プログラムの数です。①は64個ずつ2台で動かします。HBv3の全コアを使う指定ではありません。どちらも1プロセスに1 CPUを割り当て、ノードを専有します。
 
